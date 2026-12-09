@@ -1,0 +1,13 @@
+C1:
+-Trung bình: O(n + m + klog k). 
+Cụ thể: duyệt B để đưa vào bảng băm mất O(m), duyệt A mất O(n), sắp xếp danh sách kết quả mất O(klog k). 
+Do điều kiện k <= 101, chi phí sắp xếp klog k là hằng số rất nhỏ nên thời gian chạy thực tế đạt mức tuyến tính O(n + m).
+-Trường hợp xấu nhất: O(n^2 + m^2) nếu xảy ra đụng độ băm (hash collision) liên tiếp trên toàn bộ dữ liệu 
+(hiếm gặp với hàm băm chuẩn hiện đại).
+
+C2:
+Độ phức tạp thời gian: O(nlog n + mlog m). Sắp xếp mảng A tốn O(n log n) và sắp xếp mảng B tốn O(m log m).
+Vòng lặp hai con trỏ duyệt qua mỗi phần tử của A và B tối đa một lần nên tốn O(n + m).
+
+C3:
+Độ phức tạp thời gian: O(n + m + K). Tìm min(B), Max(B) mất O(m); tần suất của A mất O(n); duyệt mảng đếm kích thước K mất O(K).
